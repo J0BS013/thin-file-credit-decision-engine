@@ -4,7 +4,7 @@ An end-to-end Decision Science system for simulated applicants with limited trad
 
 All data is synthetic. The project is for local experimentation, methodology review, and reproducible testing; it is not production lending software.
 
-**[Open the live demo →](https://thin-file-credit-decision.streamlit.app/)**<br>
+**[Open the live demo →](https://thin-file-credit-decision.streamlit.app/)** · [Read the case study →](https://j0bs013.github.io/joabe-santos-portfolio/work/thin-file-credit-decision-engine/)<br>
 *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
 ## What it does
